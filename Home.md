@@ -1,4 +1,4 @@
-1. Check out from git
+* 1. Check out from git
 git clone https://github.com/weiyutyy/hydro
 cd hydro
 git checkout sediment
